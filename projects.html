@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects made by me">
+    <title>My Portfolio | Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav>
+        <strong>My Portfolio</strong>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="themeButton" type="button">Change Theme</button>
+    </nav>
+</header>
+<main>
+    <h1>My Projects</h1>
+    <label for="projectSearch">Search projects</label>
+    <input id="projectSearch" type="search" placeholder="Search by title or technology">
+    <label for="techFilter">Filter by technology</label>
+    <select id="techFilter">
+        <option value="all">All technologies</option>
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+    </select>
+    <p id="projectCount" aria-live="polite"></p>
+    <div id="projectList" class="grid projects"></div>
+</main>
+<footer><p>© 2026 My Portfolio</p></footer>
+</body>
+</html>
