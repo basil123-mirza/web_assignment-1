@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the portfolio owner">
+    <title>My Portfolio | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav>
+        <strong>My Portfolio</strong>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="themeButton" type="button">Change Theme</button>
+    </nav>
+</header>
+<main>
+    <h1>Contact Me</h1>
+    <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" required minlength="3">
+        <small class="error" id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+        <small class="error" id="emailError"></small>
+
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject" required>
+            <option value="">Choose a subject</option>
+            <option>Work opportunity</option>
+            <option>Question</option>
+            <option>Other</option>
+        </select>
+        <small class="error" id="subjectError"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required minlength="20"></textarea>
+        <small class="error" id="messageError"></small>
+
+        <fieldset>
+            <legend>How did you hear about me?</legend>
+            <label><input type="radio" name="source" value="University"> University</label>
+            <label><input type="radio" name="source" value="Friend"> Friend</label>
+            <label><input type="radio" name="source" value="Internet"> Internet</label>
+        </fieldset>
+
+        <label><input type="checkbox" id="consent" required> I agree to be contacted</label>
+        <small class="error" id="consentError"></small>
+        <button type="submit">Send Message</button>
+    </form>
+    <div id="formResult" aria-live="polite"></div>
+</main>
+<footer><p>© 2026 My Portfolio</p></footer>
+</body>
+</html>
